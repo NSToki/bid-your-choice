@@ -1,0 +1,58 @@
+{
+  "bidItems": [
+    {
+      "id": 1,
+      "title": "Vintage Wooden Mantel Clock",
+      "description": "An elegant antique wooden mantel clock, echoing mid‑20th century craftsmanship.",
+      "currentBidPrice": 65.00,
+      "timeLeft": "2d 5h 30m",
+      "bidsCount": 8,
+      "image": "https://i.ebayimg.com/images/g/.../picture1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Porcelain Tea Set (8‑piece)",
+      "description": "A porcelain tea set with floral motifs and golden trim — perfect for afternoon reverie.",
+      "currentBidPrice": 120.00,
+      "timeLeft": "5d 1h 15m",
+      "bidsCount": 15,
+      "image": "https://m.media-amazon.com/images/I/71kzExbZoKL._AC_SX679_.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Signed Cricket Bat",
+      "description": "Collectible bat autographed by 2023 World Cup players, ideal for sports lovers.",
+      "currentBidPrice": 230.50,
+      "timeLeft": "1d 3h 45m",
+      "bidsCount": 13,
+      "image": "https://www.juliensauctions.com/cdn-cgi/image/width=640,quality=75/https://bid.juliensauctions.com/images/lot/1337/133738_l.jpg?ts=1720033306"
+    },
+    {
+      "id": 4,
+      "title": "Hand‑painted Canvas Artwork",
+      "description": "A vibrant abstract canvas, 24×36 inches, bursting with color and character.",
+      "currentBidPrice": 150.00,
+      "timeLeft": "3d 6h 0m",
+      "bidsCount": 10,
+      "image": "https://mykidswall.in/cdn/shop/files/colorful-waves-hand-painted-canvas-wall-painting-frame-viewC.jpg?v=1728376974&width=1100"
+    },
+    {
+      "id": 5,
+      "title": "Retro Gaming Console Bundle",
+      "description": "Classic gaming console with two controllers—nostalgia meets competition.",
+      "currentBidPrice": 110.25,
+      "timeLeft": "4d 2h 20m",
+      "bidsCount": 17,
+      "image": "https://ecommerce.datablitz.com.ph/cdn/shop/files/0-02-06-831c483612995dde1ccc9e0b9c82b11ebdc76058fc8ef847cb37680c4e24f222_8465f69a866ea5d0_700x.jpg?v=1703215493"
+    },
+    {
+      "id": 6,
+      "title": "Wireless Earbuds (New)",
+      "description": "Brand‑new Bluetooth 5.3 earbuds with charging case—sleek and portable.",
+      "currentBidPrice": 25.75,
+      "timeLeft": "12h 45m",
+      "bidsCount": 22,
+      "image": "https://cdn.mos.cms.futurecdn.net/JuQjXNLiDz6qMkQJyP4GwT-970-80.jpg.webp"
+    }
+  ]
+}
